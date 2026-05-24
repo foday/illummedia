@@ -1,0 +1,6 @@
+{
+  "name": "Illummedia AI SEO Agency",
+  "description": "A modern responsive landing page and interactive LLM SEO and GEO (Generative Engine Optimization) scanning service for Illummedia agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
